@@ -1,0 +1,17 @@
+{
+ "name": "wsod_wsod2",
+ "group": "WSL_A",
+ "stage": "S-train",
+ "verdict": "pass",
+ "reason": "converged, mAP50 above objectness alone",
+ "metric": "val mAP50 (Car, Pedestrian, Cyclist)",
+ "value": 0.0037,
+ "chance": 0.0002,
+ "first10_loss": 0.53498,
+ "last10_loss": 0.18433,
+ "gpu_h": 0.058,
+ "gpu": "1",
+ "seed": 777,
+ "date": "2026-12-22 11:01",
+ "notes": "WSOD2 (Zeng et al. 2019): OICR whose pseudo-label weights combine top-down scores with bottom-up evidence (proposal objectness), the mix moving from bottom-up to top-down over training. Workshop: edge-density objectness as the bottom-up evidence (paper: superpixel straddling, edges, contrast); CorLoc (val, present classes) 0.035; 5011 train frames with image-level labels, 6000 steps; seed 777"
+}
